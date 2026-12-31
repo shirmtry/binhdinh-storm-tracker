@@ -1,0 +1,7 @@
+*.wasm binary linguist-generated=true
+public/app.js text eol=lf linguist-generated=true
+*.rs text eol=lf
+*.toml text eol=lf
+Cargo.lock text eol=lf
+src/views/*.html text eol=lf
+src/data/mock.json text eol=lf
